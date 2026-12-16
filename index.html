@@ -1,26 +1,15 @@
-html>
-<head>
-<title>Tulika - My Portfolio</title>
-</head>
-<body> style="text-align:center; font-family: Arial; background-color: #fff0f5;">
-
-<h1>Hi, Ami Tulika! 👋</h1>
-<img src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=600" alt="Amar Guiter" width="300">
-<p> Ami guitar bajate khub valobasi 🎸 </p>
-<h2>Amar Priyo Gan🎶</h2>
-<u1>
-  <li>Dhun</li>
-  <li>Darkhast</li>
-  <li>Dil Jhoom</li>
-<p> Ami notun notun jinis sikhte valobasi! </p>
-
-<h2>Amar Pochonder Jinis</h2>
-<p>🎸 Guitar Bajano</p>
-<p>🎵 Gaan Sona</p>
-<p>💻 Coding Sikha</p>
-
-<h3>Amar sathe kotha bolo!</h3>
-<p>GitHub e amake follow koro!</p>
-
+<html>
+<body style="text-align:center; background:pink;">
+<h1> Guitar Click Game </h1>
+<h2> Score: <span id="score">0</span> </h2>
+<img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?w=400" onclick="clickGuitar()" style="width:250px;">
+<p>Guitar e click koro!</p>
+<script>
+let s = 0;
+function clickGuitar(){
+s = s + 1;
+document.getElementById("score").innerText = s;
+}
+</script>
 </body>
 </html>
